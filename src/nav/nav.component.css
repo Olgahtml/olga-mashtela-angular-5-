@@ -1,0 +1,23 @@
+.navbar {
+  display: flex;
+  background-color: #83d65c;
+  border: 5px solid green;
+}
+.site-name {
+  padding: 10px 50px;
+  color: white;
+  font-size: 20px;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande',
+    'Lucida Sans', Arial, sans-serif;
+}
+.site-menu {
+  padding: 30px 0px;
+  margin-top: 25px;
+  margin-left: 100px;
+}
+a {
+  text-decoration: none;
+  color: white;
+  font-size: 30px;
+  margin-left: 30px;
+}

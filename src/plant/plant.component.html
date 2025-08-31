@@ -1,0 +1,22 @@
+<div dir="rtl">
+  <p>שם של עץ:</p>
+  <input class="in" type="text" [(ngModel)]="plantName" />
+</div>
+<div dir="rtl" style="gap: 50px">
+  <p>מחיר:</p>
+  <input class="in" type="text" placeholder="0" [(ngModel)]="plantPrice" />
+</div>
+<div dir="rtl" style="gap: 50px">
+  <p>כמות:</p>
+  <input class="in" type="text" placeholder="0" [(ngModel)]="plantQuantity" />
+</div>
+
+<div align="center" dir="rtl">
+  <button class="push" (click)="calculateTotal()">חשב מחיר כולל</button>
+  <button class="push" (click)="clearFields()">נקה</button>
+</div>
+
+<div dir="rtl">
+  <p>מחיר כולל:</p>
+  <input class="in" type="text" placeholder="0" [value]="total" />
+</div>

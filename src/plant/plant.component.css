@@ -1,0 +1,21 @@
+.in {
+  padding: 5px;
+  margin: 5px 0;
+}
+div {
+  background-color: lightgreen;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  line-height: 10px;
+}
+p {
+  font-size: 20px;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.push {
+  border-radius: 4px solid black;
+  margin-right: 30px;
+  background-color: green;
+  font-size: 15px;
+}
